@@ -32,8 +32,8 @@ This project is designed to be **easy to customize and deploy**.
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/ton-pseudo/discord-mod-bot.git
-cd discord-mod-bot
+git clone https://github.com/ton-pseudo/discord-demo-mod-bot.git
+cd discord-demo-mod-bot
 ---
 
-> ✅ Projet open-source – parfait pour démontrer mes compétences en automatisation Python.
+> ✅ Projet open-source – perfect for demonstrating my Python automation skills.
