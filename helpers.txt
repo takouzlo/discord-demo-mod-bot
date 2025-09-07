@@ -1,0 +1,11 @@
+discord-mod-bot/
+│
+├── bot.py                  → Point d'entrée principal
+├── cogs/                   → Modules de fonctionnalités (cogs)
+│   ├── moderation.py       → Commandes de modération
+│   └── events.py           → Événements automatiques (anti-spam, mots interdits)
+├── config/
+│   └── settings.json       → Règles personnalisables (mots interdits, etc.)
+├── .env                    → Stocke le token Discord (NE JAMAIS COMMITER)
+├── requirements.txt        → Dépendances Python
+└── README.md               → Explication du projet

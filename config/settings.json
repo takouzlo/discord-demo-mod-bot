@@ -1,0 +1,6 @@
+{
+  "banned_words": ["idiot", "con", "spam", "lieninterdit.com", "sex"],
+  "max_messages_per_second": 5,
+  "log_channel_id": 1414323956378243194,
+  "prefix": "!"
+}
